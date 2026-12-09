@@ -1,0 +1,16 @@
+#include<stdio.h>
+int main()
+{
+int n,hours,mins,secs,c;
+scanf("%d",&n);
+printf("%d\n",n)
+hours=n/3600;
+c=n%3600;
+mins=c/60;
+sec=c/60;
+printf("hours=%d",hours);
+printf("min=%d",mins);
+printf("sec=%d,sec);
+return 0;
+  }
+  
